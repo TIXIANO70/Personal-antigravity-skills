@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "paper-search": {
+      "command": "uvx",
+      "args": [
+        "paper-search-mcp"
+      ]
+    }
+  }
+}
